@@ -6,6 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E2378A832E45006500318AA9 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = E2378A822E45006500318AA9 /* Alamofire */; };
+		E2378A852E45006E00318AA9 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = E2378A842E45006E00318AA9 /* SwiftyJSON */; };
+		E2378A872E45007400318AA9 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E2378A862E45007400318AA9 /* RealmSwift */; };
+		E2378A892E45007400318AA9 /* RealmSwift in Embed Frameworks */ = {isa = PBXBuildFile; productRef = E2378A862E45007400318AA9 /* RealmSwift */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		E2378A8C2E45078400318AA9 /* PromiseKit in Frameworks */ = {isa = PBXBuildFile; productRef = E2378A8B2E45078400318AA9 /* PromiseKit */; };
+		E27A6CD72E472DA3004878F4 /* DGCharts in Frameworks */ = {isa = PBXBuildFile; productRef = E27A6CD62E472DA3004878F4 /* DGCharts */; };
+		E27A6CD92E47320F004878F4 /* ChartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27A6CD82E47320F004878F4 /* ChartViewController.swift */; };
+		E2977ACB2E4732A300550DB2 /* NetWorkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2977AC52E4732A300550DB2 /* NetWorkManager.swift */; };
+		E2977ACD2E4732A300550DB2 /* RateRealm.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2977AC72E4732A300550DB2 /* RateRealm.swift */; };
+		E2977AD02E4732A300550DB2 /* ConversionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2977ABF2E4732A300550DB2 /* ConversionViewController.swift */; };
+		E2977AD12E4732A300550DB2 /* CurrencyCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2977AC02E4732A300550DB2 /* CurrencyCode.swift */; };
+		E2977AD22E4732A300550DB2 /* CurrencySelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2977AC12E4732A300550DB2 /* CurrencySelectionViewController.swift */; };
+		E2977AE32E47719000550DB2 /* CurrencyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2977AE22E47719000550DB2 /* CurrencyViewModel.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		E264C6542E41071C000C2B43 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -23,10 +39,31 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		E2378A882E45007400318AA9 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				E2378A892E45007400318AA9 /* RealmSwift in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		E264C63D2E410715000C2B43 /* CurrencyConverter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CurrencyConverter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E264C6532E41071C000C2B43 /* CurrencyConverterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CurrencyConverterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E264C65D2E41071C000C2B43 /* CurrencyConverterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CurrencyConverterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E27A6CD82E47320F004878F4 /* ChartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartViewController.swift; sourceTree = "<group>"; };
+		E2977ABF2E4732A300550DB2 /* ConversionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversionViewController.swift; sourceTree = "<group>"; };
+		E2977AC02E4732A300550DB2 /* CurrencyCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyCode.swift; sourceTree = "<group>"; };
+		E2977AC12E4732A300550DB2 /* CurrencySelectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencySelectionViewController.swift; sourceTree = "<group>"; };
+		E2977AC52E4732A300550DB2 /* NetWorkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetWorkManager.swift; sourceTree = "<group>"; };
+		E2977AC72E4732A300550DB2 /* RateRealm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RateRealm.swift; sourceTree = "<group>"; };
+		E2977AE22E47719000550DB2 /* CurrencyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -65,6 +102,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E2378A872E45007400318AA9 /* RealmSwift in Frameworks */,
+				E2378A8C2E45078400318AA9 /* PromiseKit in Frameworks */,
+				E27A6CD72E472DA3004878F4 /* DGCharts in Frameworks */,
+				E2378A852E45006E00318AA9 /* SwiftyJSON in Frameworks */,
+				E2378A832E45006500318AA9 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -85,12 +127,24 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		E2378A812E44FF2400318AA9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		E264C6342E410715000C2B43 = {
 			isa = PBXGroup;
 			children = (
+				E2977AE02E4770CC00550DB2 /* Model */,
+				E2977ADF2E4770BD00550DB2 /* Network */,
+				E2977ADE2E4770A300550DB2 /* ViewModel */,
+				E2977ADD2E47705300550DB2 /* View */,
 				E264C63F2E410715000C2B43 /* CurrencyConverter */,
 				E264C6562E41071C000C2B43 /* CurrencyConverterTests */,
 				E264C6602E41071C000C2B43 /* CurrencyConverterUITests */,
+				E2378A812E44FF2400318AA9 /* Frameworks */,
 				E264C63E2E410715000C2B43 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -105,6 +159,41 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		E2977ADD2E47705300550DB2 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				E27A6CD82E47320F004878F4 /* ChartViewController.swift */,
+				E2977ABF2E4732A300550DB2 /* ConversionViewController.swift */,
+				E2977AC12E4732A300550DB2 /* CurrencySelectionViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		E2977ADE2E4770A300550DB2 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				E2977AE22E47719000550DB2 /* CurrencyViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		E2977ADF2E4770BD00550DB2 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				E2977AC52E4732A300550DB2 /* NetWorkManager.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		E2977AE02E4770CC00550DB2 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				E2977AC72E4732A300550DB2 /* RateRealm.swift */,
+				E2977AC02E4732A300550DB2 /* CurrencyCode.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -115,6 +204,7 @@
 				E264C6392E410715000C2B43 /* Sources */,
 				E264C63A2E410715000C2B43 /* Frameworks */,
 				E264C63B2E410715000C2B43 /* Resources */,
+				E2378A882E45007400318AA9 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -125,6 +215,11 @@
 			);
 			name = CurrencyConverter;
 			packageProductDependencies = (
+				E2378A822E45006500318AA9 /* Alamofire */,
+				E2378A842E45006E00318AA9 /* SwiftyJSON */,
+				E2378A862E45007400318AA9 /* RealmSwift */,
+				E2378A8B2E45078400318AA9 /* PromiseKit */,
+				E27A6CD62E472DA3004878F4 /* DGCharts */,
 			);
 			productName = CurrencyConverter;
 			productReference = E264C63D2E410715000C2B43 /* CurrencyConverter.app */;
@@ -208,6 +303,13 @@
 			);
 			mainGroup = E264C6342E410715000C2B43;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E25F14D82E43C71D0040D303 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				E25F14D92E43C8C80040D303 /* XCRemoteSwiftPackageReference "SwiftyJSON" */,
+				E25F14DA2E43CF880040D303 /* XCRemoteSwiftPackageReference "realm-swift" */,
+				E2378A8A2E45077200318AA9 /* XCRemoteSwiftPackageReference "PromiseKit" */,
+				E27A6CD52E472D76004878F4 /* XCRemoteSwiftPackageReference "Charts" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E264C63E2E410715000C2B43 /* Products */;
 			projectDirPath = "";
@@ -249,6 +351,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E27A6CD92E47320F004878F4 /* ChartViewController.swift in Sources */,
+				E2977AE32E47719000550DB2 /* CurrencyViewModel.swift in Sources */,
+				E2977ACB2E4732A300550DB2 /* NetWorkManager.swift in Sources */,
+				E2977ACD2E4732A300550DB2 /* RateRealm.swift in Sources */,
+				E2977AD02E4732A300550DB2 /* ConversionViewController.swift in Sources */,
+				E2977AD12E4732A300550DB2 /* CurrencyCode.swift in Sources */,
+				E2977AD22E4732A300550DB2 /* CurrencySelectionViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -571,6 +680,77 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E2378A8A2E45077200318AA9 /* XCRemoteSwiftPackageReference "PromiseKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mxcl/PromiseKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.2.0;
+			};
+		};
+		E25F14D82E43C71D0040D303 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+		E25F14D92E43C8C80040D303 /* XCRemoteSwiftPackageReference "SwiftyJSON" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyJSON/SwiftyJSON.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+		E25F14DA2E43CF880040D303 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+		E27A6CD52E472D76004878F4 /* XCRemoteSwiftPackageReference "Charts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/danielgindi/Charts.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E2378A822E45006500318AA9 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E25F14D82E43C71D0040D303 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		E2378A842E45006E00318AA9 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E25F14D92E43C8C80040D303 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+		E2378A862E45007400318AA9 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E25F14DA2E43CF880040D303 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+		E2378A8B2E45078400318AA9 /* PromiseKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E2378A8A2E45077200318AA9 /* XCRemoteSwiftPackageReference "PromiseKit" */;
+			productName = PromiseKit;
+		};
+		E27A6CD62E472DA3004878F4 /* DGCharts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E27A6CD52E472D76004878F4 /* XCRemoteSwiftPackageReference "Charts" */;
+			productName = DGCharts;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E264C6352E410715000C2B43 /* Project object */;
 }
